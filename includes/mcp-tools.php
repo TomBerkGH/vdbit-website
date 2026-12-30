@@ -32,8 +32,8 @@ function mcp_tools(array $content): array
             'name'        => 'list_services',
             'title'       => 'Diensten',
             'summary'     => 'De diensten die ik aanbied, met een korte uitleg per dienst.',
-            'description' => 'List the services ' . SITE['name'] . ' offers, such as AI integrations, process optimisation, custom software, MCP integrations, '
-                . 'fast prototyping and fast delivery to production with agentic workflows, and helping people and companies get started with AI themselves.',
+            'description' => 'List the services ' . SITE['name'] . ' offers: AI integrations, MCP layers on top of business software (such as an ERP system or FLEX), process optimisation, custom software, '
+                . 'and helping people and companies get started with AI themselves.',
             'handler'     => static fn (): array => [
                 'services' => array_map(static fn (array $service): array => array_diff_key($service, ['icon' => true]), $content['services']),
             ],
@@ -41,9 +41,11 @@ function mcp_tools(array $content): array
         [
             'name'        => 'list_cases',
             'title'       => 'Projecten',
-            'summary'     => 'Voorbeeldprojecten, zoals het traceability-systeem en het FLEX-platform.',
-            'description' => 'List example projects and products, including the industrial traceability system with MCP and the FLEX asset management platform.',
-            'handler'     => static fn (): array => ['cases' => $content['cases']],
+            'summary'     => 'Voorbeeldprojecten, zoals het traceability-systeem, machinemonitoring en het FLEX-platform.',
+            'description' => 'List example projects and products, including the industrial traceability system with MCP, machine monitoring and the FLEX asset management platform with its MCP integration.',
+            'handler'     => static fn (): array => [
+                'cases' => array_map(static fn (array $case): array => array_diff_key($case, ['image' => true]), $content['cases']),
+            ],
         ],
         [
             'name'        => 'get_work_approach',

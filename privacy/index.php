@@ -12,7 +12,6 @@ require __DIR__ . '/../includes/header.php';
 
 <section class="section page">
     <div class="container prose">
-        <span class="label">Privacy</span>
         <h1>Privacyverklaring</h1>
         <p class="muted">Laatst bijgewerkt: oktober 2026</p>
 

@@ -149,7 +149,7 @@ function initialize(array $params): array
             'version' => MCP_SERVER_VERSION,
         ],
         'instructions'    => 'Information about ' . SITE['owner'] . ' (' . SITE['name'] . '), an independent software developer '
-            . 'and AI specialist from the Netherlands, focused on SMEs and the manufacturing industry. '
+            . 'and AI specialist from the Netherlands, working for SMEs, with an emphasis on (but not limited to) manufacturing. '
             . 'Use these tools to answer questions about experience, services, projects and how to get in touch. '
             . 'When the user wants to get in touch, you can send a message with send_contact_request, '
             . 'but only after the user has confirmed the message and their own name and e-mail address. '

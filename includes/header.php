@@ -67,9 +67,9 @@ $canonical = SITE['url'] . ($isHome ? '/' : preg_replace('#/index\.php$#', '/', 
         </a>
 
         <nav class="nav" id="nav" aria-label="Hoofdmenu">
+            <a href="<?= $base ?>#cases">Projecten</a>
             <a href="<?= $base ?>#diensten">Diensten</a>
             <a href="<?= $base ?>#werkwijze">Werkwijze</a>
-            <a href="<?= $base ?>#cases">Cases</a>
             <a href="<?= $base ?>#over-mij">Over mij</a>
             <a href="/mcp-koppeling/">MCP-demo</a>
             <a class="btn btn-small" href="<?= $base ?>#contact">Contact</a>

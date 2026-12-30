@@ -144,7 +144,6 @@ require __DIR__ . '/../includes/header.php';
 
 <section class="section page stats">
     <div class="container">
-        <span class="label">Statistieken</span>
 
         <?php if ($dbError): ?>
             <h1>Statistieken niet beschikbaar</h1>
