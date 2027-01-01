@@ -18,7 +18,7 @@ $examples = [
     'Welke diensten biedt ' . SITE['name'] . ' aan voor een productiebedrijf?',
     'Geef een voorbeeld van een project met MCP in de industrie.',
     'Hoe verloopt een traject, van eerste gesprek tot werkend systeem?',
-    'Stuur ' . SITE['owner'] . ' een bericht dat ik interesse heb in een AI-workshop.',
+    'Stuur ' . SITE['owner'] . ' een bericht dat ik interesse heb in een A.I.-workshop.',
 ];
 
 $curlExample = <<<BASH
@@ -40,11 +40,11 @@ require __DIR__ . '/../includes/header.php';
 <section class="hero">
     <div class="container hero-inner">
         <div class="hero-text mcp-intro">
-            <h1>Praat met deze website via AI.</h1>
+            <h1>Praat met deze website via A.I.</h1>
             <p class="lede">
-                Deze website heeft een eigen MCP-server. Koppel je AI-assistent eraan en stel zelf vragen over mijn
-                ervaring, diensten en projecten, of laat de AI direct een bericht naar me sturen. Het is een kleine demo
-                van wat ik bij klanten bouw: AI die rechtstreeks met je eigen systemen en data werkt.
+                Deze website heeft een eigen MCP-server. Koppel je A.I.-assistent eraan en stel zelf vragen over mijn
+                ervaring, diensten en projecten, of laat de A.I. direct een bericht naar me sturen. Het is een kleine demo
+                van wat ik bij klanten bouw: A.I. die rechtstreeks met je eigen systemen en data werkt.
             </p>
             <span class="on-air">Live</span>
             <div class="code-block code-block-solid">
@@ -75,13 +75,13 @@ require __DIR__ . '/../includes/header.php';
             <div>
                 <h2>Wat is MCP?</h2>
                 <p>
-                    Het <strong>Model Context Protocol</strong> is een open standaard waarmee AI-assistenten zoals Claude
-                    veilig gegevens kunnen opvragen uit andere systemen. Een MCP-server biedt <em>tools</em> aan; de AI
+                    Het <strong>Model Context Protocol</strong> is een open standaard waarmee A.I.-assistenten zoals Claude
+                    veilig gegevens kunnen opvragen uit andere systemen. Een MCP-server biedt <em>tools</em> aan; de A.I.
                     bepaalt zelf welke tool hij nodig heeft om je vraag te beantwoorden.
                 </p>
                 <p>
                     In een fabriek kan dat een ERP-, MES- of traceability-systeem zijn. Je vraagt dan bijvoorbeeld
-                    <em>&ldquo;welke orders lopen vandaag achter?&rdquo;</em> en de AI haalt het antwoord direct uit de bron.
+                    <em>&ldquo;welke orders lopen vandaag achter?&rdquo;</em> en de A.I. haalt het antwoord direct uit de bron.
                     Hier is de bron gewoon deze website.
                 </p>
             </div>
@@ -141,7 +141,7 @@ require __DIR__ . '/../includes/header.php';
                 </div>
             </article>
         </div>
-        <p class="muted mcp-note">Andere AI-clients die MCP via HTTP ondersteunen, werken met dezelfde URL.</p>
+        <p class="muted mcp-note">Andere A.I.-clients die MCP via HTTP ondersteunen, werken met dezelfde URL.</p>
     </div>
 </section>
 
@@ -175,16 +175,16 @@ require __DIR__ . '/../includes/header.php';
             </table>
         </div>
 
-        <h2 class="mcp-heading">AI die ook iets dóét</h2>
+        <h2 class="mcp-heading">A.I. die ook iets dóét</h2>
         <div class="mcp-explain mcp-explain-tight">
             <div>
                 <p>
-                    De meeste tools lezen alleen gegevens. Met <code>send_contact_request</code> kan je AI-assistent ook een
-                    bericht naar mij sturen, bijvoorbeeld om een kennismaking aan te vragen. Je AI laat je eerst het bericht
+                    De meeste tools lezen alleen gegevens. Met <code>send_contact_request</code> kan je A.I.-assistent ook een
+                    bericht naar mij sturen, bijvoorbeeld om een kennismaking aan te vragen. Je A.I. laat je eerst het bericht
                     zien en vraagt om bevestiging; het bericht komt bij mij binnen net als via het contactformulier.
                 </p>
                 <p>
-                    Precies zo kan AI in jouw bedrijf een werkorder aanmaken, een storing melden of een order vrijgeven:
+                    Precies zo kan A.I. in jouw bedrijf een werkorder aanmaken, een storing melden of een order vrijgeven:
                     altijd met duidelijke grenzen en met de mens die bevestigt.
                 </p>
             </div>
@@ -204,7 +204,7 @@ require __DIR__ . '/../includes/header.php';
             <div>
                 <p>
                     Elke pagina van deze site biedt dezelfde tools ook aan via <strong>WebMCP</strong>, een nieuwe webstandaard
-                    waarmee een AI-agent in je browser direct met een website werkt. Je hoeft dan niets in te stellen: de agent
+                    waarmee een A.I.-agent in je browser direct met een website werkt. Je hoeft dan niets in te stellen: de agent
                     ziet de tools zodra je de site opent, in plaats van knoppen te zoeken en formulieren in te vullen.
                 </p>
                 <p>
@@ -246,7 +246,7 @@ require __DIR__ . '/../includes/header.php';
         <div class="mcp-cta">
             <div>
                 <h2>Dit ook voor jouw systemen?</h2>
-                <p>Ik bouw MCP-koppelingen op ERP, MES, traceability en maatwerksoftware, zodat je team AI kan laten werken met de eigen bedrijfsdata.</p>
+                <p>Ik bouw MCP-koppelingen op ERP, MES, traceability en maatwerksoftware, zodat je team A.I. kan laten werken met de eigen bedrijfsdata.</p>
             </div>
             <a class="btn" href="/#contact">Plan een kennismaking</a>
         </div>

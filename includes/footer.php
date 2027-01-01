@@ -4,7 +4,7 @@
     <div class="container footer-inner">
         <div>
             <img class="logo" src="/assets/img/logo-vdb-it-dark.webp" alt="<?= e(SITE['name']) ?>" width="643" height="315" loading="lazy">
-            <p class="footer-tagline">AI en software voor het MKB en de maakindustrie.</p>
+            <p class="footer-tagline">A.I. en software voor het MKB en de maakindustrie.</p>
         </div>
         <address>
             <?= e(SITE['name']) ?> &middot; <?= e(SITE['owner']) ?><br>

@@ -21,10 +21,10 @@ require __DIR__ . '/includes/header.php';
 <section class="hero">
     <div class="container hero-inner">
         <div class="hero-text">
-            <h1>AI die werkt op de werkvloer.</h1>
+            <h1>A.I. die werkt op de werkvloer.</h1>
             <p class="lede">
                 Ik ben <?= e(SITE['owner']) ?>, softwareontwikkelaar uit <?= e(SITE['city']) ?> met bijna 20 jaar ervaring.
-                Ik bouw software en AI voor het MKB, gekoppeld aan de systemen en machines die er al staan.
+                Ik bouw software en A.I. voor het MKB, gekoppeld aan de systemen en machines die er al staan.
                 Veel van mijn werk doe ik voor productiebedrijven, maar ook andere bedrijven kunnen bij me terecht.
             </p>
             <div class="hero-actions">
@@ -65,8 +65,8 @@ require __DIR__ . '/includes/header.php';
                 <span class="on-air">Live</span>
                 <h3>Deze website heeft zelf een MCP-server</h3>
                 <p>
-                    Koppel je AI-assistent aan deze site en vraag naar mijn ervaring en projecten, of laat hem een bericht
-                    naar me sturen. Zo koppel ik AI ook aan de systemen van klanten.
+                    Koppel je A.I.-assistent aan deze site en vraag naar mijn ervaring en projecten, of laat hem een bericht
+                    naar me sturen. Zo koppel ik A.I. ook aan de systemen van klanten.
                 </p>
             </div>
             <div>
@@ -75,7 +75,7 @@ require __DIR__ . '/includes/header.php';
                     <code><?= e($mcpUrl) ?></code>
                 </div>
                 <p class="mcp-demo-hint">
-                    <a href="/mcp-koppeling/">Zo koppel je je AI-assistent</a>
+                    <a href="/mcp-koppeling/">Zo koppel je je A.I.-assistent</a>
                     <a href="<?= e(SITE['github']) ?>" target="_blank" rel="noopener">Broncode op GitHub</a>
                 </p>
             </div>
@@ -86,7 +86,7 @@ require __DIR__ . '/includes/header.php';
 <section class="section band-green" id="diensten">
     <div class="container">
         <h2>Waarmee ik je help</h2>
-        <p class="section-intro">Geen AI om de AI, maar oplossingen die passen bij jouw processen en mensen.</p>
+        <p class="section-intro">Geen A.I. om de A.I., maar oplossingen die passen bij jouw processen en mensen.</p>
         <dl class="service-list">
             <?php foreach ($content['services'] as $service): ?>
                 <div>
@@ -124,7 +124,7 @@ require __DIR__ . '/includes/header.php';
         </div>
         <ul class="fact-row">
             <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></svg><span>Ervaring</span><strong>Bijna 20 jaar</strong></li>
-            <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10H7zM10.5 10.5h3v3h-3zM9 3v4M15 3v4M9 17v4M15 17v4M3 9h4M3 15h4M17 9h4M17 15h4"/></svg><span>Specialisme</span><strong>AI &amp; MCP</strong></li>
+            <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10H7zM10.5 10.5h3v3h-3zM9 3v4M15 3v4M9 17v4M15 17v4M3 9h4M3 15h4M17 9h4M17 15h4"/></svg><span>Specialisme</span><strong>A.I. &amp; MCP</strong></li>
             <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21V10l6 4v-4l6 4V4h6v17zM8 17.5h2M14 17.5h2"/></svg><span>Sector</span><strong>MKB, vooral productie</strong></li>
             <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21l-7-9 2-7h10l2 7zM10 8.5h4v4h-4z"/></svg><span>Standplaats</span><strong><?= e(SITE['city']) ?></strong></li>
         </ul>
@@ -134,7 +134,7 @@ require __DIR__ . '/includes/header.php';
 <section class="section band-green" id="contact">
     <div class="container contact">
         <div class="contact-text">
-            <h2>Benieuwd wat AI voor jouw bedrijf kan doen?</h2>
+            <h2>Benieuwd wat A.I. voor jouw bedrijf kan doen?</h2>
             <div class="contact-person">
                 <img src="<?= asset('assets/img/tom-van-den-berk.webp') ?>" alt="" width="800" height="800" loading="lazy">
                 <p>Vertel kort waar je tegenaan loopt. Je krijgt antwoord van mij persoonlijk, binnen één werkdag.</p>
@@ -144,7 +144,7 @@ require __DIR__ . '/includes/header.php';
                 <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg><span>Mail</span><a href="mailto:<?= e(SITE['email']) ?>"><?= e(SITE['email']) ?></a></li>
             </ul>
             <div class="contact-mcp">
-                <p><strong>Liever via AI?</strong> Je AI-assistent kan je bericht ook voor je sturen, via de MCP-server van deze site.</p>
+                <p><strong>Liever via A.I.?</strong> Je A.I.-assistent kan je bericht ook voor je sturen, via de MCP-server van deze site.</p>
                 <a href="/mcp-koppeling/">Naar de MCP-koppeling</a>
             </div>
         </div>

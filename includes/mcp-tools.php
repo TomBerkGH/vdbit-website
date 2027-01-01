@@ -72,7 +72,7 @@ function mcp_tools(array $content): array
         [
             'name'        => 'send_contact_request',
             'title'       => 'Bericht sturen',
-            'summary'     => 'Stuurt namens de gebruiker een bericht naar mij, bijvoorbeeld voor een kennismaking. De AI vraagt eerst om bevestiging.',
+            'summary'     => 'Stuurt namens de gebruiker een bericht naar mij, bijvoorbeeld voor een kennismaking. De A.I. vraagt eerst om bevestiging.',
             'description' => 'Send a message to ' . SITE['owner'] . ' on behalf of the user, for example to request an introduction, a workshop or a quote. '
                 . 'Only use this when the user explicitly asks to get in touch. Before sending, show the user the exact message and confirm '
                 . 'their own name and e-mail address; never make these up. The message is always delivered to ' . SITE['name'] . ' only. '

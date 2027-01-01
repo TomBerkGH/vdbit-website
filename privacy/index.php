@@ -22,7 +22,7 @@ require __DIR__ . '/../includes/header.php';
 
         <h2>Welke gegevens verwerk ik?</h2>
         <p>
-            Als je het contactformulier invult, mij mailt of via een AI-assistent een bericht stuurt met de
+            Als je het contactformulier invult, mij mailt of via een A.I.-assistent een bericht stuurt met de
             MCP-koppeling van deze site, ontvang ik de gegevens die je zelf opgeeft: je naam, e-mailadres en bericht,
             en als je die invult ook je bedrijfsnaam en telefoonnummer.
         </p>
