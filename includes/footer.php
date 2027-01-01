@@ -3,8 +3,7 @@
 <footer class="site-footer">
     <div class="container footer-inner">
         <div>
-            <img class="logo logo-light" src="/assets/img/logo-vdb-it.webp" alt="<?= e(SITE['name']) ?>" width="643" height="315" loading="lazy">
-            <img class="logo logo-dark" src="/assets/img/logo-vdb-it-dark.webp" alt="" width="643" height="315" loading="lazy">
+            <img class="logo" src="/assets/img/logo-vdb-it-dark.webp" alt="<?= e(SITE['name']) ?>" width="643" height="315" loading="lazy">
             <p class="footer-tagline">AI en software voor het MKB en de maakindustrie.</p>
         </div>
         <address>

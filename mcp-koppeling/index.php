@@ -241,7 +241,7 @@ require __DIR__ . '/../includes/header.php';
     </div>
 </section>
 
-<section class="section">
+<section class="section band-green">
     <div class="container">
         <div class="mcp-cta">
             <div>
